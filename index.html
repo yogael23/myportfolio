@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yoga El Saputra | Portfolio</title>
+  <meta name="description" content="IT Support &amp; Web Developer based in Batam, Indonesia.">
+  <meta name="theme-color" content="#0B1220">
+  <!-- shortcut: og:image must be an absolute URL; set https://<project>.vercel.app/assets/foto-yoga.webp after deploy (see README). Webp; convert to JPG if previews break -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Yoga El Saputra | Portfolio">
+  <meta property="og:description" content="IT Support &amp; Web Developer based in Batam, Indonesia.">
+  <meta property="og:image" content="assets/foto-yoga.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js')</script>
+  <script src="script.js" defer onerror="document.documentElement.classList.remove('js')"></script>
+</head>
+<body>
+  <nav class="nav" aria-label="Main">
+    <a class="nav-link" href="#home" aria-label="Home">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Home</span>
+    </a>
+    <a class="nav-link" href="#about" aria-label="About">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span>About</span>
+    </a>
+    <a class="nav-link" href="#journey" aria-label="Journey">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg><span>Journey</span>
+    </a>
+    <a class="nav-link" href="#portfolio" aria-label="Portfolio">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span>Portfolio</span>
+    </a>
+    <a class="nav-link" href="#contact" aria-label="Contact">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>Contact</span>
+    </a>
+  </nav>
+
+  <main>
+    <section id="home" class="hero">
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-content">
+        <p class="hero-hi reveal">Hi, I'm</p>
+        <h1 class="hero-name reveal">Yoga El Saputra</h1>
+        <p class="hero-role reveal">IT Support &amp; Web Developer · Batam, Indonesia</p>
+        <div class="hero-actions reveal">
+          <a class="btn btn-primary" href="assets/cv-yoga-el-saputra.pdf" target="_blank" rel="noopener">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>
+            View CV
+          </a>
+          <a class="btn btn-ghost" href="#contact">Contact Me</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container about">
+        <div class="about-photo reveal">
+          <img src="assets/foto-yoga.webp" width="1086" height="1448" alt="Portrait of Yoga El Saputra" loading="lazy">
+        </div>
+        <div class="about-text reveal">
+          <h2 class="section-title"><span>About</span> Me</h2>
+          <p>Informatics Engineering graduate from UIN Sultan Syarif Kasim Riau (GPA 3.52). I build and maintain IT infrastructure — servers, networks, CCTV and hardware — and develop web systems such as a real-time stock and cashier app. I also trained in AI and machine learning at Orbit Future Academy and published research on sentiment classification.</p>
+          <ul class="stats">
+            <li><strong>3.52</strong><span>GPA</span></li>
+            <li><strong>3</strong><span>Work Experiences</span></li>
+            <li><strong>10</strong><span>Certificates</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="journey" class="section">
+      <div class="container">
+        <h2 class="section-title reveal">My <span>Journey</span></h2>
+
+        <h3 class="group-title reveal">Education</h3>
+        <ol class="timeline">
+          <li class="entry reveal">
+            <h4>UIN Sultan Syarif Kasim Riau</h4>
+            <p class="role">Bachelor's Degree in Informatics Engineering</p>
+            <p class="meta">2020 – 2024 · Riau, Indonesia</p>
+            <ul><li>Graduated with a GPA of 3.52 / 4.00</li></ul>
+          </li>
+        </ol>
+
+        <h3 class="group-title reveal">Work &amp; Internship</h3>
+        <ol class="timeline">
+          <li class="entry reveal">
+            <h4>PT Thornova Solar Indonesia</h4>
+            <p class="role">Information Technology (IT)</p>
+            <p class="meta">Aug 2024 · Riau, Indonesia</p>
+            <ul>
+              <li>Built and managed company servers, including security and regular updates</li>
+              <li>Designed and managed network infrastructure: routers, switches and firewalls</li>
+              <li>Installed and maintained CCTV systems; repaired hardware and handled data backup</li>
+              <li>Supported the ERP and Mess systems and trained employees to use them</li>
+            </ul>
+          </li>
+          <li class="entry reveal">
+            <h4>CV EO Group</h4>
+            <p class="role">Admin &amp; System Manager</p>
+            <p class="meta">Sep 2023 – Jul 2024 · Riau, Indonesia</p>
+            <ul>
+              <li>Developed a stock management and cashier website with real-time sales integration</li>
+              <li>Maintained and troubleshot the system in daily operation</li>
+              <li>Prepared financial reports on transactions, stock and cash flow for three stores</li>
+              <li>Coordinated digital promotions with the social media team</li>
+            </ul>
+          </li>
+          <li class="entry reveal">
+            <h4>Orbit Future Academy</h4>
+            <p class="role">AI Intern (MBKM)</p>
+            <p class="meta">Feb – Jun 2023 · Kepulauan Riau, Indonesia</p>
+            <ul>
+              <li>Studied AI, Machine Learning, Deep Learning, Computer Vision, Data Science and NLP</li>
+              <li>Built a sentiment classification website as the final project</li>
+            </ul>
+          </li>
+        </ol>
+
+        <h3 class="group-title reveal">Organization</h3>
+        <ol class="timeline">
+          <li class="entry reveal">
+            <h4>Informatics Engineering Social Action</h4>
+            <p class="role">Head of Event Division</p>
+            <p class="meta">2022 – 2023 · Riau, Indonesia</p>
+            <ul>
+              <li>Led event planning from concept to execution</li>
+              <li>Coordinated across divisions and ran evaluation meetings</li>
+            </ul>
+          </li>
+          <li class="entry reveal">
+            <h4>Informatics Engineering Student Association UIN Suska Riau</h4>
+            <p class="role">Deputy Secretary</p>
+            <p class="meta">2021 – 2022 · Riau, Indonesia</p>
+            <ul>
+              <li>Managed document archiving and the organization's agenda</li>
+              <li>Acted as liaison between executives, members and external parties</li>
+            </ul>
+          </li>
+          <li class="entry reveal">
+            <h4>Himatif Congress</h4>
+            <p class="role">Vice Chairman</p>
+            <p class="meta">2021 · Riau, Indonesia</p>
+            <ul>
+              <li>Assisted the Chairman in strategic decision-making</li>
+              <li>Kept communication flowing between team members and divisions</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="section-title reveal">My <span>Skills</span></h2>
+        <div class="skill-group reveal">
+          <h3>Hard Skills</h3>
+          <ul class="chips">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li><li>PHP</li><li>Laravel</li><li>Python</li>
+            <li>SQL</li><li>Cisco</li><li>ERP &amp; Mess</li><li>Microsoft Office</li>
+          </ul>
+        </div>
+        <div class="skill-group reveal">
+          <h3>Soft Skills</h3>
+          <ul class="chips">
+            <li>Effective Communication</li><li>Adaptability</li><li>Multitasking</li><li>Time Management</li>
+            <li>Attention to Detail</li><li>Teamwork</li><li>Problem Solving</li>
+          </ul>
+        </div>
+        <div class="skill-group reveal">
+          <h3>Languages</h3>
+          <ul class="chips"><li>Indonesian</li><li>English</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="section">
+      <div class="container">
+        <h2 class="section-title reveal">My <span>Portfolio</span></h2>
+        <div class="tabs reveal" role="tablist" aria-label="Portfolio">
+          <button id="tab-projects" class="tab" type="button" role="tab" aria-selected="true" aria-controls="panel-projects">Projects <span class="count">3</span></button>
+          <button id="tab-certs" class="tab" type="button" role="tab" aria-selected="false" aria-controls="panel-certs" tabindex="-1">Certificates <span class="count">10</span></button>
+        </div>
+
+        <div id="panel-projects" class="panel" role="tabpanel" aria-labelledby="tab-projects">
+          <div class="grid">
+            <article class="project reveal">
+              <div class="cover cover-1"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.5 7.2L4 21l1.8-5.5A8 8 0 1 1 21 12z"/><path d="M9 10h.01M15 10h.01M9.5 14a3.5 3.5 0 0 0 5 0"/></svg></div>
+              <div class="project-body">
+                <h3>Sentiment Classification System (SVM TF-IDF)</h3>
+                <p class="meta">Final Project · Apr – May 2024</p>
+                <ul class="tags"><li>Python</li><li>SVM</li><li>TF-IDF</li><li>NLP</li></ul>
+                <button class="btn btn-ghost btn-sm" type="button" data-open="dlg-sentiment">Details</button>
+              </div>
+            </article>
+            <article class="project reveal">
+              <div class="cover cover-2"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M3 3h2l2.4 11.2a1 1 0 0 0 1 .8h9.2a1 1 0 0 0 1-.8L21 7H6"/></svg></div>
+              <div class="project-body">
+                <h3>Stock &amp; Cashier Management Website</h3>
+                <p class="meta">CV EO Group · Jan – Feb 2024</p>
+                <ul class="tags"><li>Web App</li><li>Inventory</li><li>Cashier</li><li>Real-time</li></ul>
+                <button class="btn btn-ghost btn-sm" type="button" data-open="dlg-eogroup">Details</button>
+              </div>
+            </article>
+            <article class="project reveal">
+              <div class="cover cover-3"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></div>
+              <div class="project-body">
+                <h3>Electric Vehicle Sentiment Classification Website</h3>
+                <p class="meta">MBKM Final Project, Orbit · Apr – May 2023</p>
+                <ul class="tags"><li>Python</li><li>Machine Learning</li><li>NLP</li><li>Web</li></ul>
+                <button class="btn btn-ghost btn-sm" type="button" data-open="dlg-ev">Details</button>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div id="panel-certs" class="panel" role="tabpanel" aria-labelledby="tab-certs" hidden>
+          <div class="grid">
+            <a class="cert" href="assets/certs/orbit-ai-mastery.jpg"><img src="assets/certs/orbit-ai-mastery.jpg" width="1240" height="877" alt="AI Mastery certificate from Orbit Future Academy" loading="lazy"><span>AI Mastery — Orbit Future Academy (Kampus Merdeka), 2023</span></a>
+            <a class="cert" href="assets/certs/codepolitan-javascript.jpg"><img src="assets/certs/codepolitan-javascript.jpg" width="1240" height="876" alt="Belajar JavaScript Dasar certificate from CodePolitan" loading="lazy"><span>Belajar JavaScript Dasar — CodePolitan, 2022</span></a>
+            <a class="cert" href="assets/certs/codepolitan-html-css.jpg"><img src="assets/certs/codepolitan-html-css.jpg" width="1240" height="876" alt="Belajar Dasar-dasar HTML dan CSS certificate from CodePolitan" loading="lazy"><span>Belajar Dasar-dasar HTML dan CSS — CodePolitan, 2022</span></a>
+            <a class="cert" href="assets/certs/codepolitan-git.jpg"><img src="assets/certs/codepolitan-git.jpg" width="1240" height="876" alt="Belajar GIT untuk Pemula certificate from CodePolitan" loading="lazy"><span>Belajar GIT untuk Pemula — CodePolitan, 2022</span></a>
+            <a class="cert" href="assets/certs/bitdegree-javascript-beginners.jpg"><img src="assets/certs/bitdegree-javascript-beginners.jpg" width="1400" height="990" alt="JavaScript Programming For Beginners certificate from BitDegree" loading="lazy"><span>JavaScript Programming For Beginners — BitDegree, 2022</span></a>
+            <a class="cert" href="assets/certs/bitdegree-html-css-js-foundation.jpg"><img src="assets/certs/bitdegree-html-css-js-foundation.jpg" width="1400" height="990" alt="Solid Foundational HTML, CSS, JavaScript certificate from BitDegree" loading="lazy"><span>Solid Foundational HTML, CSS, JavaScript — BitDegree, 2022</span></a>
+            <a class="cert" href="assets/certs/bitdegree-html-website-beginners.jpg"><img src="assets/certs/bitdegree-html-website-beginners.jpg" width="1400" height="990" alt="Learn to Code Your HTML Website certificate from BitDegree" loading="lazy"><span>Learn to Code Your HTML Website — BitDegree, 2022</span></a>
+            <a class="cert" href="assets/certs/bitdegree-javascript-quick-course.jpg"><img src="assets/certs/bitdegree-javascript-quick-course.jpg" width="1400" height="990" alt="Learn JavaScript: Quick Course for Beginners certificate from BitDegree" loading="lazy"><span>Learn JavaScript: Quick Course for Beginners — BitDegree, 2022</span></a>
+            <a class="cert" href="assets/certs/bitdegree-git-version-control.jpg"><img src="assets/certs/bitdegree-git-version-control.jpg" width="1400" height="990" alt="Git Tutorial for Beginners certificate from BitDegree" loading="lazy"><span>Git Tutorial for Beginners: Master Version Control — BitDegree, 2022</span></a>
+            <a class="cert" href="assets/certs/bitdegree-responsive-html-websites.jpg"><img src="assets/certs/bitdegree-responsive-html-websites.jpg" width="1400" height="990" alt="Learn to Build Responsive Real-world Modern HTML Websites certificate from BitDegree" loading="lazy"><span>Learn to Build Responsive Real-world Modern HTML Websites — BitDegree, 2022</span></a>
+          </div>
+        </div>
+      </div>
+
+      <dialog id="dlg-sentiment" class="dlg" aria-labelledby="dlg-sentiment-title">
+        <div class="dlg-body">
+          <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+          <h3 id="dlg-sentiment-title">Sentiment Classification System (SVM TF-IDF)</h3>
+          <p class="meta">Final Project · Apr – May 2024 · Riau, Indonesia</p>
+          <ul>
+            <li>Developed a sentiment classification system using SVM and TF-IDF to categorize sentiment in text data.</li>
+            <li>Ran experiments with different model configurations to optimize accuracy.</li>
+            <li>Published the research in Jurnal KLIK (Kajian Ilmiah Informatika dan Komputer), Vol. 4 No. 6, 2024.</li>
+          </ul>
+          <a class="btn btn-primary btn-sm" href="https://djournals.com/klik/article/view/1944" target="_blank" rel="noopener">Read the paper</a>
+        </div>
+      </dialog>
+      <dialog id="dlg-eogroup" class="dlg" aria-labelledby="dlg-eogroup-title">
+        <div class="dlg-body">
+          <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+          <h3 id="dlg-eogroup-title">Stock &amp; Cashier Management Website</h3>
+          <p class="meta">CV EO Group · Jan – Feb 2024 · Riau, Indonesia</p>
+          <ul>
+            <li>Designed and developed a stock and cashier management website for CV EO Group.</li>
+            <li>Implemented real-time inventory and transaction processing features.</li>
+            <li>Conducted extensive testing to ensure functionality and bug-free performance.</li>
+          </ul>
+        </div>
+      </dialog>
+      <dialog id="dlg-ev" class="dlg" aria-labelledby="dlg-ev-title">
+        <div class="dlg-body">
+          <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+          <h3 id="dlg-ev-title">Electric Vehicle Sentiment Classification Website</h3>
+          <p class="meta">MBKM Final Project, Orbit · Apr – May 2023 · Riau Island, Indonesia</p>
+          <ul>
+            <li>Developed a website that classifies public sentiment about electric vehicles for MBKM Orbit.</li>
+            <li>Conducted comprehensive testing to optimize accuracy, performance and security.</li>
+            <li>Created technical documentation, including a user guide and project report.</li>
+          </ul>
+        </div>
+      </dialog>
+      <dialog id="dlg-cert" class="dlg dlg-cert" aria-labelledby="dlg-cert-caption">
+        <div class="dlg-body">
+          <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+          <img id="dlg-cert-img" width="1400" height="990" alt="Certificate preview">
+          <p id="dlg-cert-caption" class="meta"></p>
+        </div>
+      </dialog>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title reveal">Let's <span>work together</span></h2>
+        <p class="lead reveal">Have an opportunity or a question? Reach me through any of these.</p>
+        <div class="contact-grid">
+          <a class="contact-card reveal" href="mailto:Yogaelsaputra04@gmail.com">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+            <strong>Email</strong><span>Yogaelsaputra04@gmail.com</span>
+          </a>
+          <!-- shortcut: LinkedIn search URL until Yoga sends his profile URL; replace it then -->
+          <a class="contact-card reveal" href="https://www.linkedin.com/search/results/people/?keywords=Yoga%20El%20Saputra" target="_blank" rel="noopener">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>
+            <strong>LinkedIn</strong><span>Yoga El Saputra</span>
+          </a>
+          <a class="contact-card reveal" href="https://wa.me/6285763041420" target="_blank" rel="noopener">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.7-4.6A8.5 8.5 0 1 1 8 19.5z"/><path d="M9 9.5c.3 2.5 2.5 4.7 5 5l1-1.4-2-1-1 .8a4 4 0 0 1-1.9-1.9l.8-1-1-2z"/></svg>
+            <strong>WhatsApp</strong><span>+62 857-6304-1420</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">© 2026 Yoga El Saputra</footer>
+</body>
+</html>
