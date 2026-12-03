@@ -60,8 +60,6 @@ File `.vercelignore` memastikan folder `docs/` dan `tests/` tidak ikut online.
 
 ## Yang masih perlu dilengkapi
 
-- [ ] **URL LinkedIn asli.** Saat ini tombol LinkedIn masih membuka pencarian nama. Cari komentar `shortcut: LinkedIn` di `index.html`, lalu ganti `href` di bawahnya.
 - [ ] **Gambar pratinjau link (setelah online).** Supaya foto muncul saat link dibagikan di WhatsApp atau LinkedIn, ubah `content="assets/foto-yoga.webp"` pada `og:image` di `index.html` menjadi alamat lengkap, misalnya `https://<nama-proyek>.vercel.app/assets/foto-yoga.webp`.
-- [ ] **Kontak.** Pastikan email `Yogaelsaputra04@gmail.com` dan WhatsApp `0857-6304-1420` masih aktif.
 - [ ] **Link proyek EO Group (opsional).** Situs www.eogroup88.com sedang tidak bisa dibuka, jadi linknya tidak dipasang.
 - [ ] **Screenshot proyek (opsional).** Kalau ada, screenshot bisa menggantikan sampul gradien di kartu proyek.

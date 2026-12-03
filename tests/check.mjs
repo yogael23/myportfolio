@@ -117,7 +117,7 @@ const checks = [
       ...mustContain('home', ['Yoga El Saputra']),
       ...mustContain('about', ['3.52']),
       ...mustContain('journey', ['Thornova', 'EO Group', 'Orbit Future Academy', 'Sultan Syarif Kasim']),
-      ...mustContain('contact', ['href="mailto:Yogaelsaputra04@gmail.com"', 'href="https://wa.me/6285763041420"', 'linkedin.com']),
+      ...mustContain('contact', ['href="mailto:Yogaelsaputra04@gmail.com"', 'href="https://wa.me/6285763041420"', 'href="https://www.linkedin.com/in/yogaelsaputra/"']),
     ],
   },
   {
