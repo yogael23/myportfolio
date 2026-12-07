@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FDE68A"/><stop offset="1" stop-color="#F97316"/></linearGradient></defs><rect width="800" height="600" fill="url(#g)"/>
+<circle cx="576" cy="168.00000000000003" r="72" fill="#fff" opacity=".85"/>
+<path d="M0 372L200 264L360 348L544 228L800 336V600H0Z" fill="#000" opacity=".18"/>
+<path d="M0 444L240 372L480 432L800 360V600H0Z" fill="#000" opacity=".22"/>
+<text x="400" y="560" text-anchor="middle" font-family="Arial, sans-serif" font-size="40" font-weight="700" fill="#fff">Photo 2</text></svg>

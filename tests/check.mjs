@@ -48,10 +48,10 @@ const checks = [
         .map((u) => `missing ${u}`),
   },
   {
-    name: 'img has alt, width, height',
+    name: 'img has alt (empty for decoration), width, height',
     fn: () =>
       tags('img')
-        .filter((t) => !/\balt="[^"]+"/.test(t) || !/\bwidth="\d+"/.test(t) || !/\bheight="\d+"/.test(t))
+        .filter((t) => !/\balt="[^"]*"/.test(t) || !/\bwidth="\d+"/.test(t) || !/\bheight="\d+"/.test(t))
         .map((t) => t.slice(0, 90)),
   },
   {
@@ -74,19 +74,19 @@ const checks = [
     fn: () => repoTextFiles().filter((f) => NIK.test(readFileSync(join(root, f), 'utf8'))),
   },
   {
-    name: 'white text on filled accent meets WCAG AA',
+    name: 'accent colours meet WCAG AA',
     fn: () => {
       const fill = token('accent-strong');
-      const text = token('accent-text');
-      if (!fill || !text) return ['--accent-strong or --accent-text token missing'];
+      const text = token('accent');
+      const bg = token('bg');
+      if (!fill || !text || !bg) return ['--accent-strong, --accent or --bg token missing'];
       const out = [];
       if (contrast('#ffffff', fill) < 4.5) out.push(`#fff on ${fill} is ${contrast('#ffffff', fill).toFixed(2)}:1`);
-      // #142646 = the hero's blue glow over --bg, the lightest spot behind "Hi, I'm"
-      if (contrast(text, '#142646') < 4.5) out.push(`${text} on hero glow is ${contrast(text, '#142646').toFixed(2)}:1`);
+      if (contrast(text, bg) < 4.5) out.push(`${text} on ${bg} is ${contrast(text, bg).toFixed(2)}:1`);
       for (const sel of ['.btn-primary', '.btn-primary.btn-sm', '.nav-link.active', '.tab[aria-selected="true"]']) {
         if (!/background:\s*var\(--accent-strong\)/.test(ruleBody(sel))) out.push(`${sel} background is not var(--accent-strong)`);
       }
-      if (!/color:\s*var\(--accent-text\)/.test(ruleBody('.hero-hi'))) out.push('.hero-hi color is not var(--accent-text)');
+      if (!/color:\s*var\(--accent\)/.test(ruleBody('.hi'))) out.push('.hi color is not var(--accent)');
       return out;
     },
   },
@@ -108,24 +108,20 @@ const checks = [
       ),
   },
   {
-    name: 'hero canvas exists',
-    fn: () => (/<canvas\b[^>]*id="hero-canvas"/.test(html) ? [] : ['#hero-canvas missing']),
-  },
-  {
     name: 'section content',
     fn: () => [
       ...mustContain('home', ['Yoga El Saputra']),
-      ...mustContain('about', ['3.52']),
+      ...mustContain('about', ['IT Infrastructure']),
       ...mustContain('journey', ['Thornova', 'EO Group', 'Orbit Future Academy', 'Sultan Syarif Kasim']),
       ...mustContain('contact', ['href="mailto:Yogaelsaputra04@gmail.com"', 'href="https://wa.me/6285763041420"', 'href="https://www.linkedin.com/in/yogaelsaputra/"']),
     ],
   },
   {
-    name: 'portfolio has 3 projects and 10 certificates',
+    name: 'portfolio has 4 projects and 10 certificates',
     fn: () => {
       const projects = tags('article').filter((t) => /class="[^"]*\bproject\b/.test(t)).length;
       const certs = tags('a').filter((t) => /class="[^"]*\bcert\b/.test(t)).length;
-      return [projects !== 3 && `${projects} projects`, certs !== 10 && `${certs} certificates`].filter(Boolean);
+      return [projects !== 4 && `${projects} projects`, certs !== 10 && `${certs} certificates`].filter(Boolean);
     },
   },
   {
@@ -143,6 +139,18 @@ const checks = [
         const t = tags('button').find((b) => b.includes(`id="${id}"`)) ?? '';
         return !t.includes('role="tab"') || !/aria-controls="[^"]+"/.test(t);
       }),
+  },
+  {
+    name: 'every language translates every marked text',
+    fn: () => {
+      const sandbox = {};
+      new Function('window', read('lang.js') ?? '')(sandbox);
+      const keys = [...new Set(values(/data-i18n(?:-[a-z-]+)?="([^"]+)"/g))];
+      return Object.entries(sandbox.I18N ?? { 'lang.js': {} }).flatMap(([lang, dict]) => [
+        ...keys.filter((k) => !dict[k]).map((k) => `${lang} lacks "${k}"`),
+        ...Object.keys(dict).filter((k) => !keys.includes(k)).map((k) => `${lang} has unused "${k}"`),
+      ]);
+    },
   },
   {
     name: 'target=_blank has rel=noopener',
