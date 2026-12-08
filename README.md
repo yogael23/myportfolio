@@ -39,14 +39,14 @@ Kelima bahasa tampil sebagai deretan tombol: di pojok kanan atas pada layar leba
    - `width` dan `height` dengan ukuran asli gambar
    - teks `alt` dan teks di dalam `<span>`
 3. Perbarui angka sertifikat di kartu folder `<strong>10</strong>Certificates`.
-4. Ubah angka `10` di `tests/check.mjs` (pemeriksaan "portfolio has 3 projects and 10 certificates").
+4. Ubah angka `10` di `tests/check.mjs` (pemeriksaan "portfolio has 5 projects and 10 certificates").
 5. Jalankan pemeriksa: `node tests/check.mjs`. Hasilnya harus `ALL CHECKS PASSED`.
 
 ## Menambah proyek
 
 1. Di `index.html`, salin satu blok `<article class="project">` dan satu blok `<dialog>` miliknya.
 2. Beri `id` baru pada dialog, misalnya `dlg-proyek-baru`, dan samakan dengan `data-open="dlg-proyek-baru"` di tombol Details.
-3. Perbarui angka di kartu folder `<strong>4</strong>Projects` dan angka `4` di `tests/check.mjs`.
+3. Perbarui angka di kartu folder `<strong>5</strong>Projects` dan angka `5` di `tests/check.mjs`.
 4. Jalankan `node tests/check.mjs`.
 
 ## Online di Vercel (gratis)
