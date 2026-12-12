@@ -11,10 +11,10 @@
   <meta property="og:description" content="Portfolio of Yoga El Saputra, IT Infrastructure &amp; Developer in Batam, Indonesia.">
   <meta property="og:image" content="https://myportfolio-seven-gray.vercel.app/assets/foto-yoga.webp">
   <!-- ?v=N: raise N after changing these files, so browsers stop using the old cached copy -->
-  <link rel="stylesheet" href="style.css?v=40">
+  <link rel="stylesheet" href="style.css?v=41">
   <script>document.documentElement.classList.add('js')</script>
-  <script src="lang.js?v=40" defer></script>
-  <script src="script.js?v=40" defer onerror="document.documentElement.classList.remove('js')"></script>
+  <script src="lang.js?v=41" defer></script>
+  <script src="script.js?v=41" defer onerror="document.documentElement.classList.remove('js')"></script>
 </head>
 <body>
   <nav class="nav" aria-label="Main">
@@ -151,7 +151,7 @@
             <span class="folder-back" aria-hidden="true">
               <span class="paper" style="background-image: url(assets/projects/sentiment.svg)"></span><span class="paper" style="background-image: url(assets/projects/eogroup.svg)"></span><span class="paper" style="background-image: url(assets/projects/ev.svg)"></span>
             </span>
-            <span class="folder-front"><span><strong>8</strong><span data-i18n="projects">Projects</span></span><span class="dots" aria-hidden="true">•••</span></span>
+            <span class="folder-front"><span><strong>9</strong><span data-i18n="projects">Projects</span></span><span class="dots" aria-hidden="true">•••</span></span>
           </a>
           <a class="folder reveal" href="#portfolio-list" data-tab="tab-certs">
             <span class="folder-back" aria-hidden="true">
@@ -200,6 +200,12 @@
                 <h3 data-i18n="p5Title">HRIS – Human Resource Information System</h3>
                 <p class="desc" data-i18n="p5Desc">A full HR system for multi-branch companies: employee data, attendance, leave, overtime and payroll, with fingerprint and face ID machines.</p>
                 <button class="btn btn-primary btn-sm" type="button" data-open="dlg-hris"><span data-i18n="details">Details</span> <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+              </article>
+              <article class="project">
+                <img class="cover" src="assets/projects/lancar.svg" width="800" height="400" alt="English speaking practice with red-pen corrections and a CEFR level (illustration)" loading="lazy">
+                <h3 data-i18n="p9Title">Lancar – AI English Speaking Coach</h3>
+                <p class="desc" data-i18n="p9Desc">An app for practising spoken English with an AI coach: voice chat, real-life simulations and corrections matched to the learner's CEFR level.</p>
+                <button class="btn btn-primary btn-sm" type="button" data-open="dlg-lancar"><span data-i18n="details">Details</span> <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
               </article>
               <article class="project">
                 <img class="cover" src="assets/projects/eorentcar.webp" width="800" height="400" alt="Home page of the EO Rentcar Batam website" loading="lazy">
@@ -365,6 +371,18 @@
             <li data-i18n="d8a">Deployed 139 Hikvision IP cameras, including PTZ units, on 4 NVRs: 83 cameras in Building 1 and 56 in Building 2.</li>
             <li data-i18n="d8b">Planned camera placement and storage so every area is recorded 24/7.</li>
             <li data-i18n="d8c">Handle maintenance and footage retrieval when an incident needs to be checked.</li>
+          </ul>
+        </div>
+      </dialog>
+      <dialog id="dlg-lancar" class="dlg" aria-labelledby="dlg-lancar-title">
+        <div class="dlg-body">
+          <button class="dlg-close" type="button" aria-label="Close" data-i18n-aria-label="close">&times;</button>
+          <h3 id="dlg-lancar-title" data-i18n="d9Title">Lancar – AI English Speaking Coach</h3>
+          <p class="meta" data-i18n="d9Meta">Personal project · In development · HTML, CSS, JavaScript, AI</p>
+          <ul>
+            <li data-i18n="d9a">A placement test sets the learner's CEFR level, then voice conversations with an animated AI buddy that shows subtitles and reacts with moods such as laughing or getting annoyed.</li>
+            <li data-i18n="d9b">A coach mode corrects mistakes in red pen, suggests a better sentence and highlights new vocabulary, matched to the learner's level.</li>
+            <li data-i18n="d9c">Real-life simulations with missions (airport, café, hotel, doctor), picture reading cards that are corrected instantly, scored exercises and daily progress tracking.</li>
           </ul>
         </div>
       </dialog>
