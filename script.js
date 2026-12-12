@@ -201,7 +201,7 @@ function initReveal() {
 
 function initNav(nav) {
   const links = [...nav.querySelectorAll('.nav-link')];
-  const NAV_SECTION = { journey: 'about', skills: 'about', portfolio: 'portfolio-list', gallery: 'portfolio-list' }; // nav href per section; Portfolio skips the giant-word intro
+  const NAV_SECTION = { journey: 'about', skills: 'about', gallery: 'portfolio' }; // sections without their own nav link
   let current = links[0];
   const placeMascot = () => nav.style.setProperty('--mascot-x', `${current.offsetLeft + current.offsetWidth / 2}px`);
   const setActive = (id) =>
