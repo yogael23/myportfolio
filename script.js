@@ -26,26 +26,6 @@ function initTabs() {
   );
 }
 
-function initCarousel(carousel) {
-  const track = carousel.querySelector('.track');
-  const prev = carousel.querySelector('.car-prev');
-  const next = carousel.querySelector('.car-next');
-  const smooth = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
-  const update = () => {
-    prev.disabled = track.scrollLeft <= 4;
-    next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 4;
-  };
-  const step = (dir) => {
-    const card = track.querySelector('.project');
-    track.scrollBy({ left: dir * (card.offsetWidth + parseFloat(getComputedStyle(track).columnGap)), behavior: smooth });
-  };
-  prev.addEventListener('click', () => step(-1));
-  next.addEventListener('click', () => step(1));
-  track.addEventListener('scroll', update, { passive: true });
-  addEventListener('resize', update);
-  update();
-}
-
 function initContactForm(form) {
   // No backend: hand the message to the visitor's email app, with name and address in the body.
   form.addEventListener('submit', (e) => {
@@ -167,7 +147,7 @@ function initLang(picker) {
     document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : lang;
     document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
     for (const btn of buttons) btn.setAttribute('aria-pressed', String(btn.dataset.lang === lang));
-    dispatchEvent(new Event('resize')); // nav mascot, carousel buttons and the giant word re-measure the new text
+    dispatchEvent(new Event('resize')); // nav mascot and the giant word re-measure the new text
   };
   const buttons = [...picker.querySelectorAll('[data-lang]')];
   let saved = null;
@@ -257,7 +237,6 @@ function init() {
   initNav(document.querySelector('.nav'));
   initTabs();
   initDialogs();
-  initCarousel(document.querySelector('.carousel'));
   initContactForm(document.getElementById('contact-form'));
   initHero(document.getElementById('home'));
 }

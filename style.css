@@ -302,17 +302,12 @@ html.js .lang { display: flex; }
 [hidden] { display: none !important; }
 /* Without JS the tabs cannot switch, so show both panels and drop the tab bar */
 html:not(.js) #panel-certs[hidden] { display: block !important; }
-html:not(.js) .tabs, html:not(.js) .car-btn { display: none; }
+html:not(.js) .tabs { display: none; }
 
-/* Project carousel: native horizontal scroll, buttons just nudge it */
-.carousel { position: relative; margin-top: 44px; }
-.track {
-  display: flex; justify-content: safe center; gap: 28px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none;
-  padding: 12px max(var(--gutter), calc((100vw - var(--page)) / 2)) 36px;
-}
-.track::-webkit-scrollbar { display: none; }
+/* Project cards: same grid as the certificates */
+.carousel { margin-top: 0; }
 .project {
-  flex: 0 0 min(clamp(430px, 28vw, 500px), 84vw); scroll-snap-align: center; display: flex; flex-direction: column;
+  display: flex; flex-direction: column;
   padding: 18px; background: #fff; border-radius: 18px; box-shadow: 0 14px 40px rgba(15, 23, 42, 0.1);
 }
 .cover { width: 100%; aspect-ratio: 2 / 1; object-fit: cover; border-radius: 12px; }
@@ -322,18 +317,6 @@ html:not(.js) .tabs, html:not(.js) .car-btn { display: none; }
   display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
 }
 .project .btn { align-self: flex-start; margin-top: auto; }
-.car-btn {
-  position: absolute; top: 38%; z-index: 2; width: 46px; height: 46px; border: 0; border-radius: 50%;
-  display: grid; place-items: center; cursor: pointer;
-  background: var(--accent-strong); color: #fff; box-shadow: 0 6px 18px rgba(37, 99, 235, 0.4);
-}
-.car-btn .icon { width: 22px; height: 22px; }
-.car-btn:disabled { opacity: 0; pointer-events: none; }
-.car-prev { left: 16px; }
-.car-next { right: 16px; }
-/* Arabic (right to left): the carousel keeps scrolling left to right, so its buttons and scroll maths stay simple */
-[dir="rtl"] .track { direction: ltr; }
-[dir="rtl"] .project { direction: rtl; }
 
 /* Gallery: tilted photos scattered across the section (a plain 2-column grid on small screens) */
 .gallery { display: grid; grid-template-columns: 1fr 1fr; align-items: start; gap: 18px; max-width: var(--page); margin: 0 auto; }
