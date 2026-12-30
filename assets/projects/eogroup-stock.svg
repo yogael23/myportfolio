@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1E3A8A"/><stop offset="1" stop-color="#2563EB"/></linearGradient></defs><rect width="800" height="400" fill="url(#g)"/><rect x="60" y="36" width="680" height="400" rx="14" fill="#fff"/>
+<path d="M74 36h652a14 14 0 0 1 14 14v22H60V50a14 14 0 0 1 14-14z" fill="#F1F5F9"/>
+<circle cx="84" cy="54" r="5" fill="#F87171"/><circle cx="100" cy="54" r="5" fill="#FBBF24"/><circle cx="116" cy="54" r="5" fill="#34D399"/>
+<rect x="250" y="46" width="300" height="16" rx="8" fill="#fff"/>
+<rect x="84" y="88" width="34" height="34" rx="8" fill="#1E3A8A"/><text x="101" y="110" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">EO</text>
+<text x="128" y="111" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A">Stock</text>
+<g font-family="Arial, sans-serif" font-size="12">
+<rect x="84" y="136" width="140" height="58" rx="10" fill="#EFF6FF"/><text x="98" y="158" fill="#64748B">Ready</text><text x="98" y="182" font-size="18" font-weight="700" fill="#1D4ED8">128</text>
+<rect x="234" y="136" width="140" height="58" rx="10" fill="#ECFDF5"/><text x="248" y="158" fill="#64748B">Sold today</text><text x="248" y="182" font-size="18" font-weight="700" fill="#047857">9</text>
+<rect x="384" y="136" width="140" height="58" rx="10" fill="#FEF3C7"/><text x="398" y="158" fill="#64748B">In service</text><text x="398" y="182" font-size="18" font-weight="700" fill="#B45309">3</text>
+</g>
+<g font-family="Arial, sans-serif" font-size="12" fill="#0F172A">
+<rect x="84" y="208" width="440" height="30" rx="6" fill="#F8FAFC"/><text x="98" y="228" font-weight="700">13 PRO 256</text><text x="200" y="228" fill="#64748B">White · Wifi Only</text><rect x="440" y="215" width="70" height="16" rx="8" fill="#DCFCE7"/><text x="452" y="227" font-size="10" fill="#047857">IMEI valid</text>
+<rect x="84" y="244" width="440" height="30" rx="6" fill="#F8FAFC"/><text x="98" y="264" font-weight="700">15 PM 256</text><text x="200" y="264" fill="#64748B">Natural · Ex iBox</text><rect x="440" y="251" width="70" height="16" rx="8" fill="#DCFCE7"/><text x="452" y="263" font-size="10" fill="#047857">IMEI valid</text>
+<rect x="84" y="280" width="440" height="30" rx="6" fill="#F8FAFC"/><text x="98" y="300" font-weight="700">12 128</text><text x="200" y="300" fill="#64748B">Blue · Permanen BC</text><rect x="440" y="287" width="70" height="16" rx="8" fill="#DCFCE7"/><text x="452" y="299" font-size="10" fill="#047857">IMEI valid</text>
+</g>
+<rect x="544" y="88" width="172" height="236" rx="18" fill="#0F172A"/><rect x="554" y="98" width="152" height="216" rx="12" fill="#1E293B"/>
+<rect x="572" y="150" width="116" height="74" rx="6" fill="#fff"/>
+<text x="580" y="166" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#0F172A">13 PRO 256</text>
+<g fill="#0F172A"><rect x="580" y="174" width="2" height="30"/><rect x="584" y="174" width="1" height="30"/><rect x="587" y="174" width="3" height="30"/><rect x="592" y="174" width="1" height="30"/><rect x="595" y="174" width="2" height="30"/><rect x="600" y="174" width="1" height="30"/><rect x="603" y="174" width="3" height="30"/><rect x="608" y="174" width="1" height="30"/><rect x="611" y="174" width="2" height="30"/><rect x="616" y="174" width="1" height="30"/><rect x="619" y="174" width="3" height="30"/><rect x="624" y="174" width="2" height="30"/><rect x="628" y="174" width="1" height="30"/><rect x="631" y="174" width="3" height="30"/><rect x="636" y="174" width="1" height="30"/><rect x="639" y="174" width="2" height="30"/><rect x="644" y="174" width="1" height="30"/><rect x="647" y="174" width="3" height="30"/><rect x="652" y="174" width="1" height="30"/><rect x="655" y="174" width="2" height="30"/><rect x="660" y="174" width="3" height="30"/><rect x="665" y="174" width="1" height="30"/><rect x="668" y="174" width="2" height="30"/><rect x="672" y="174" width="1" height="30"/></g>
+<text x="580" y="216" font-family="Arial, sans-serif" font-size="8" fill="#334155">353981108822838</text>
+<rect x="566" y="140" width="128" height="94" rx="8" fill="none" stroke="#22C55E" stroke-width="3" stroke-dasharray="14 8"/>
+<text x="630" y="262" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">Scan IMEI</text>
+<circle cx="630" cy="290" r="12" fill="#2563EB"/>
+</svg>

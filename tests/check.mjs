@@ -117,11 +117,11 @@ const checks = [
     ],
   },
   {
-    name: 'portfolio shows 6 projects and 11 certificates',
+    name: 'portfolio shows 7 projects and 11 certificates',
     fn: () => {
       const projects = tags('article').filter((t) => /class="[^"]*\bproject\b/.test(t) && !/\bhidden\b/.test(t)).length;
       const certs = tags('a').filter((t) => /class="[^"]*\bcert\b/.test(t)).length;
-      return [projects !== 6 && `${projects} projects`, certs !== 11 && `${certs} certificates`].filter(Boolean);
+      return [projects !== 7 && `${projects} projects`, certs !== 11 && `${certs} certificates`].filter(Boolean);
     },
   },
   {
